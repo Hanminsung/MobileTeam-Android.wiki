@@ -2,6 +2,8 @@ MobileTeam-Android 3조 Wiki 입니다
 
 ## The title
 
+마음을 잡아줘
+
 ***
 
 ## Member information (+e-mail address)
