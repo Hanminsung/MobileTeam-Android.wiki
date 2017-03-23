@@ -44,13 +44,13 @@ MobileTeam-Android 3조 Wiki 입니다
 
 The function which  has to go outside or move to walk around with '마음' natually lead to work out for players health. We will make  app be gonna offer physical and mental cure for people
 
-Our purpose is not feeding dog. As Showing The dogs have got hurted from people come to people, this application will offer childhood and healing for adults and education about value of animal like반려견 for children. So we are gonna consider the change of emotion of 마음 as important
+Our purpose is not feeding dog. As Showing The dogs have got hurted from people come to people, this application will offer childhood and healing for adults and education about value of animal like Pet_dog for children. So we are gonna consider the change of emotion of 마음 as important
 
 ***
 
 ## Key features (advantages)
 
-Player will control 마음 , walking street with 마음 feeding and making good face to catch feeling of 마음
+Player will control '마음', walking street with '마음' feeding and making good face to catch feeling of '마음'
 
 ***
 
