@@ -53,6 +53,14 @@ Our purpose is not feeding dog. As Showing The dogs have got hurted from people 
 
 Player will control '마음', walking street with '마음' feeding and making good face to catch feeling of '마음'
 
+저희의 핵심기술은 '센서&GPS&얼굴인식' 을 이용한 진행방식입니다
+
+1. 마음이와 산책기능 - 사람이 실제로 움직임으로서 강아지를 산책시킬수 있는기술
+
+2. 마음이 먹이주기 - 핸드폰을 흔들어 먹이를 주는방식
+
+3. 강아지와 친밀도 상승 이벤트 - 얼굴표정인식을 한뒤 사람의 표정에따라 마음이와 친밀도가 상승되는 이벤트
+
 ***
 
 ## Roles of each member
