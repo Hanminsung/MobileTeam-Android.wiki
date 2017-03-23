@@ -1,8 +1,7 @@
 MobileTeam-Android 3조 Wiki 입니다
 
 ## The title
-
-# 마음을 받아줘
+### 마음을 받아줘
 
 ***
 
