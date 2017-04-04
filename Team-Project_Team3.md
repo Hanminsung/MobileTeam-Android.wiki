@@ -21,6 +21,43 @@ This application shows the dogs 'mind' approaching people. This application give
 
 ***
 
+## Target
+
+: Because we designed the app to improve the negative perception of organic dogs and draw attention to organic dogs, we chose the target according to its motivation.
+
+1) A person who like dogs and are interested in dogs
+2) A person who are not interested in the issue of organic dogs or who have negative perceptions
+3) A child who wants to care a puppy
+4) A person who like decorating games or killing time games
+
+***
+
+## Contents (in details)
+
+People start the app with the slogan 'A man throws away a dog, but a dog does not forsake a man'. Proceed in repertory format. A user finds a dog in a box next to a garbage heap. The user takes the puppy home because the dog is suffering from rain.
+
+Our games are divided into story mode and normal mode.
+In the story mode, the epilogue shows the process of coming to the user's home in a simple way and starts the game. On the game screen, you will have three functions: 1) Feeding 2) Washing 3) Playing, and you can receive a letter from your "마음이" according to your intimacy.
+The letter will be kept in your mailbox until you finish the story mode.
+When the intimacy reaches a certain level, the ending mode is displayed and the normal mode is opened.
+
+Normal mode is an outdoor mode, in which "마음이" is touched to get the heart.
+Once the hearts are gathered, you can decorate your "마음이" by purchasing clothes, accessories, etc. of the heart in the shop
+
+***
+
+## Key features (advantages)
+
+1) Washing (touch the screen) - change the activity to a bathroom and create a soap and shower icon at the bottom. Wash your dog with a soap icon to wash away the soap bubbles by using the shower icon -> Intimacy rise (heart rise).
+2) Feeding (SENSOR) - Change the activity to beakers shaped capacity. Using the sensor, the user shakes the cell phone, causing the feed to fall off. This feature makes your phone feel like a feed bag. Feed should be made to fit the baseline. -> Intimacy rise (heart rise). If the baseline is not over and underestimated, the intimacy does not rise.
+3) Play (touch the screen) - After changing the activity, we pass the criteria of score, distance or time through a simple game such as avoiding the common ‘똥피하기’ we know. -> Intimacy rise (heart rise).
+4) Letters - Whenever an intimacy exceeds the criteria set by the developer, such as 10 or 20, a letter-like message comes from the ‘마음이’. It is about the ‘마음이’ that you feel as you become more intimate with your users.
+5) ‘마음이’ Tab (Touch ‘마음이’) - Provides hearts for a certain number of times when the ‘마음이’ touches the tab.
+6) Decorate with items (‘마음이’, house) - You can purchase items using hearts, and you can decorate your 마음이and 마음이’ s house with this item.
+* What are hearts? Intimacy? - Hearts are used to buy items in normal mode after the story mode ends. Intimacy can be increased by caring for the 마음이 and is expressed as a heart out of the story mode.
+
+***
+
 ## Timeline & Progress 
 
  * 03.22: Team Git created
@@ -41,52 +78,21 @@ This application shows the dogs 'mind' approaching people. This application give
 
 ***
 
-## Target
-
-: Because we designed the app to improve the negative perception of organic dogs and draw attention to organic dogs, we chose the target according to its motivation.
-
-1) A person who like dogs and are interested in dogs
-2) A person who are not interested in the issue of organic dogs or who have negative perceptions
-3) A child who wants to care a puppy
-4) A person who like decorating games or killing time games
-
-***
-
-## Contents (in details)
-
-The function which  has to go outside or move to walk around with '마음' natually lead to work out for players health. We will make  app be gonna offer physical and mental cure for people
-
-Our purpose is not feeding dog. As Showing The dogs have got hurted from people come to people, this application will offer childhood and healing for adults and education about value of animal like Pet_dog for children. So we are gonna consider the change of emotion of 마음 as important
-
-***
-
-## Key features (advantages)
-
-Player will control '마음', walking street with '마음' feeding and making good face to catch feeling of '마음'
-
-저희의 핵심기술은 '센서&GPS&얼굴인식' 을 이용한 진행방식입니다
-
-1. 마음이와 산책기능 - 사람이 실제로 움직임으로서 강아지를 산책시킬수 있는기술
-
-2. 마음이 먹이주기 - 핸드폰을 흔들어 먹이를 주는방식
-
-3. 강아지와 친밀도 상승 이벤트 - 얼굴표정인식을 한뒤 사람의 표정에따라 마음이와 친밀도가 상승되는 이벤트
-
-***
-
 ## Roles of each member
 
 * Minsung Han 
   - Final presentation 
-  - GUI
-  - Feed Function
+  - Feed function
+  - Manage and make item
+
 * Aleum Jeon
   - Mid-term presentation
-  - GUI
-  - Walking function
+  - Playing function
+  - Tap function
+
 * Sulki Cho 
   - Proposal presentation
-  - GUI
-  - Facial recognition
+  - Washing function
+  - Manage heart
 
 ***
