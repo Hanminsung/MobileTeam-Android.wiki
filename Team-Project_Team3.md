@@ -13,6 +13,14 @@ MobileTeam-Android 3조 Wiki 입니다
 
 ***
 
+## Brief description
+
+: This app is an application that starts with the user bringing the "마음이", a dog abandoned on the roadside. The user must open the heart of “마음이”. It is a program that catches the heart of ”마음이” through activities such as shaking feeding food, washing a dirty “마음이”, playing with a simple game.
+
+This application shows the dogs 'mind' approaching people. This application gives healing to adults and gives a change of perception to those who are not interested in organic dog problems or those who have negative perceptions. And I wanted to give the children educational elements. Depending on the degree of intimacy, you can get the feeling that you are communicating with real animals by adding the ability to send letters from “마음이”. At the end of the story, add the ability to touch "마음이" on existing features. With this function, you can purchase items that can be used to decorate your “마음이”.
+
+***
+
 ## Timeline & Progress 
 
  * 03.22: Team Git created
@@ -81,13 +89,4 @@ Player will control '마음', walking street with '마음' feeding and making go
   - GUI
   - Facial recognition
 
-***
-
-## Brief description
-
-1. Abandoned Dog  
-2. Healing
-3. Education
-
-This program which we are gonna make is for health and education. This application is the process of opening mind of '마음' for user step by step
 ***
