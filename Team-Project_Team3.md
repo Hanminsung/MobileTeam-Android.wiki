@@ -35,9 +35,12 @@ MobileTeam-Android 3조 Wiki 입니다
 
 ## Target
 
-* A person who like dogs and are interested in dogs
-* Young children who want dogs
-* A person who wants to exercise more fun
+: Because we designed the app to improve the negative perception of organic dogs and draw attention to organic dogs, we chose the target according to its motivation.
+
+1) A person who like dogs and are interested in dogs
+2) A person who are not interested in the issue of organic dogs or who have negative perceptions
+3) A child who wants to care a puppy
+4) A person who like decorating games or killing time games
 
 ***
 
